@@ -1,6 +1,7 @@
 import React, { Fragment } from 'react';
 
 import Image from 'next/image';
+import Link from 'next/link';
 
 import { useMediaMatch } from 'rooks';
 import { EffectCoverflow, Navigation, Pagination } from 'swiper';
@@ -242,12 +243,26 @@ export const HomePage: PageComponent<{}, StaticPageLayoutProps> = () => {
         <h2 className="font-serif text-3xl md:text-[40px] text-green md:leading-[56px] font-bold">
           Partners:
         </h2>
-        <div className="flex flex-col items-center gap-8 mt-5 md:mt-14 md:flex-row md:gap-10">
+        <div className="flex flex-col items-center gap-8 mt-5 md:mt-14 md:flex-row md:flex-wrap md:gap-10">
           <div className="flex-shrink-0">
             <Image src="/images/mongabay-horizontal.png" alt="Mongabay" width={333} height={50} />
           </div>
           <div className="flex-shrink-0">
             <Image src="/images/vizzuality.png" alt="Vizzuality" width={245} height={63} />
+          </div>
+          <div className="flex-shrink-0">
+            <Link
+              href="https://climateresilience.ucsc.edu"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Image
+                src="/images/cccr-ucsc.png"
+                alt="Center for Coastal Climate Resilience, UC Santa Cruz"
+                width={140}
+                height={63}
+              />
+            </Link>
           </div>
         </div>
       </LayoutContainer>
